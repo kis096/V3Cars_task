@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Searchable Car Listing</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <p class="eyebrow">Task 10</p>
+        <h1>Searchable Car Listing</h1>
+        <p class="subtitle">
+          Search by model name, filter by brand, and sort prices in Indian Rupees.
+        </p>
+      </header>
+
+      <section class="controls-panel" aria-label="Car filters and sorting">
+        <div class="control-group">
+          <label for="search-input">Search Model</label>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="e.g. Swift, Nexon..."
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="control-group">
+          <label for="brand-select">Brand</label>
+          <select id="brand-select">
+            <option value="all">All Brands</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="sort-select">Sort by Price</label>
+          <select id="sort-select">
+            <option value="default">Original Order</option>
+            <option value="asc">Price: Low to High</option>
+            <option value="desc">Price: High to Low</option>
+          </select>
+        </div>
+
+        <div class="control-actions">
+          <button type="button" id="reset-btn" class="reset-btn">Reset</button>
+        </div>
+      </section>
+
+      <section class="results-meta" aria-live="polite">
+        <p id="result-count" class="result-count">Count: 5</p>
+      </section>
+
+      <section aria-label="Car results">
+        <div id="car-grid" class="car-grid"></div>
+        <p id="no-results" class="no-results" hidden>
+          No matching cars found. Try adjusting your search or filters, or click Reset.
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
